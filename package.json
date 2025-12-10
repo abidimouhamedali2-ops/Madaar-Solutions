@@ -1,0 +1,14 @@
+{
+    "name": "madaar-ticketing-system",
+    "version": "1.0.0",
+    "description": "Madaar Solutions Internal Ticketing System",
+    "scripts": {
+        "postinstall": "cd frontend && npm install",
+        "dev": "concurrently \"cd backend && python3 manage.py runserver\" \"cd frontend && npm run dev\"",
+        "dev:backend": "cd backend && python3 manage.py runserver",
+        "dev:frontend": "cd frontend && npm run dev"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
